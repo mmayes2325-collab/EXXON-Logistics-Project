@@ -1,0 +1,1 @@
+This is my first data analytics project for operations. I created a fake shipment data spreadsheet in **Excel**. I used **IF** formulas to find delayed shipments and SUMIF formulas to calculate the total cost of those delays. Then I moved the file into **Power BI** to create a visual donut chart dashboard of the costs.
